@@ -1,0 +1,27 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# production
+/build
+
+# local env files (never commit real keys)
+.env
+.env*.local
+
+# local database: catalogue, admin password hash and session secret
+/data/
+
+# misc
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+
+# image-curation working files (optional tooling; safe to delete)
+/scripts/stock/originals/
+/scripts/stock/thumbs/
+/scripts/stock/sheets/
